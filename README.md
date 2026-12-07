@@ -1,2 +1,2 @@
 # Student-Attendance-Performance-Portal
-Lab Project
+Software Engineering Lab Project
