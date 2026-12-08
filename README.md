@@ -1,7 +1,6 @@
-<<<<<<< HEAD
 # SAPP - Student Attendance & Performance Portal
 
-Mini project for Software Engineering Lab (Experiment 14) - Faizan Ahmad Siddiqui.
+Mini project for Software Engineering Lab - Faizan Ahmad Siddiqui.
 
 A web portal where **admins** manage users and courses, **teachers** mark attendance and enter marks,
 and **students** see their own attendance, marks, grade and low-attendance alerts.
@@ -79,6 +78,3 @@ python metrics.py sapp.py            # size, cyclomatic complexity, Halstead
 | FR-19 low-attendance alert | `services.student_alerts` |
 | BR-1 75% rule, BR-2 teacher owns course, BR-3 marks limit, BR-4 7-day edit window, BR-5 active course | `sapp.py`, `services.py` |
 =======
-# Student-Attendance-Performance-Portal
-Software Engineering Lab Project
->>>>>>> e7bee15cf6cedc77526af00244fcdcd2894c4857
