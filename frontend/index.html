@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAPP - Student Attendance &amp; Performance Portal</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <!-- Login screen (FR-1) -->
+  <div id="login-view" class="login-wrap">
+    <form id="login-form" class="card login-card">
+      <h1>SAPP</h1>
+      <p class="muted">Student Attendance &amp; Performance Portal</p>
+      <label>Username <input id="login-user" autocomplete="username" required></label>
+      <label>Password <input id="login-pass" type="password" autocomplete="current-password" required></label>
+      <div id="login-error" class="error" role="alert"></div>
+      <button type="submit" class="primary">Log in</button>
+    </form>
+  </div>
+
+  <!-- Main app, shown after login -->
+  <div id="app-view" hidden>
+    <header class="topbar">
+      <div class="brand">SAPP</div>
+      <nav id="nav" class="tabs"></nav>
+      <div class="user-box">
+        <span id="user-label"></span>
+        <button id="pwd-btn" class="link">Change password</button>
+        <button id="logout-btn" class="secondary">Log out</button>
+      </div>
+    </header>
+    <div id="toast" class="toast" hidden></div>
+    <main id="content"></main>
+  </div>
+
+  <dialog id="dialog"></dialog>
+  <script src="/static/app.js"></script>
+</body>
+</html>
